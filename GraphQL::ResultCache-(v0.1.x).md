@@ -1,5 +1,3 @@
-# GraphQL::ResultCache (v0.1.x)
-
 This gem is to cache the json result, instead of resolved object.
 
 ## Installation
