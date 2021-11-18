@@ -5,7 +5,7 @@ This gem is to cache the json result, instead of resolved object.
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'graphql-result_cache', '~> 0.1.7'
+gem 'graphql-result_cache', '~> 0.1.8'
 ```
 
 And then execute:
